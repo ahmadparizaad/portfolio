@@ -1,0 +1,17 @@
+html{scroll-padding-top:60px}
+.menu-btn{font:12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.04em;padding:4px 10px;background:transparent;color:var(--paper);border:1px solid var(--paper);cursor:pointer;flex:0 0 auto}
+.menu-btn:hover{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.menu-btn:focus-visible{outline:2px solid var(--sky);outline-offset:3px}
+/* shortcut: rail links + MENU need 44px tap height on mobile; --rail grows so the rail does not clip them, and the tighter gap keeps MENU inside the 390px rail */
+@media(max-width:720px){:root{--rail:44px}.rail{gap:8px;letter-spacing:0}.menu-btn{min-height:44px;margin-left:auto}}
+
+.menu{position:fixed;top:var(--rail);right:0;bottom:0;width:min(380px,92vw);margin:0;background:var(--paper);color:var(--ink);border-left:2px solid var(--ink);z-index:4;display:flex;flex-direction:column;overflow-y:auto;transform:translateX(100%);visibility:hidden;transition:transform 250ms ease,visibility 0s linear 250ms}
+.menu.open{transform:none;visibility:visible;transition:transform 250ms ease,visibility 0s}
+.menu a{position:relative;display:flex;align-items:center;justify-content:space-between;font:600 clamp(28px,5vw,40px)/1.1 var(--display);letter-spacing:-.03em;text-transform:lowercase;color:var(--ink);text-decoration:none;padding:18px 20px;border-bottom:1px solid rgba(16,16,16,.2)}
+.menu a:first-child{border-top:1px solid rgba(16,16,16,.2)}
+.menu a i{font:12px/1 var(--mono);text-transform:uppercase;font-style:normal}
+.menu a:hover{background:var(--lime)}
+.menu a[aria-current="page"]::before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--lime)}
+.menu a:focus-visible{outline:2px solid var(--sky);outline-offset:-4px}
+.menu::after{content:"AHMAD PARIZAAD / STAY BUILDING";margin-top:auto;padding:16px 20px;font:12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.04em}
+@media(prefers-reduced-motion:reduce){.menu{transition:none}}

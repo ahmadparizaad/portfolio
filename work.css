@@ -1,0 +1,44 @@
+/* work.html overrides only (style.css is shared and left untouched) */
+main{scroll-behavior:smooth}
+
+/* build-log index */
+.index{list-style:none;padding:0;margin:0 0 56px;border-top:1px solid #ffffff40}
+.index li{border-bottom:1px solid #ffffff40}
+.index a{display:flex;align-items:baseline;gap:18px;padding:12px 0;text-decoration:none;font:700 clamp(24px,3.6vw,36px)/1.05 var(--display);letter-spacing:-.03em;text-transform:uppercase;transition:color .15s}
+.index .n{font:12px/1 var(--mono);letter-spacing:.04em;color:#fcfcfc80;flex:none;width:28px}
+.index .t{flex:1}
+.index a:hover,.index li.on a{color:var(--lime)}
+.index a:hover .n,.index li.on .n{color:var(--lime)}
+
+/* case as spec sheet */
+main .case{scroll-margin-top:60px;padding:48px 0;gap:0 48px;display:block}
+main .meta{position:static}
+main .case h2{margin:10px 0 14px}
+main .case .lead{margin-bottom:0}
+main .body{min-width:0}
+main .body figure{margin:0 0 28px}
+main .body figure img,main .body figure svg{display:block;width:100%;height:auto}
+.cap{font:11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.04em;background:var(--paper);color:var(--ink);padding:5px 8px;margin:0}
+main .body dl{margin:0 0 20px;gap:12px 18px}
+main .body dd{line-height:1.55}
+main .body .tags{margin-top:0}
+
+@media(min-width:900px){
+  main .case{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+  main .meta{position:sticky;top:80px;align-self:start}
+  main .body figure{margin-top:0}
+}
+
+/* mobile: media sits above the spec text */
+@media(max-width:720px){
+  main .case{padding:32px 0}
+  main .case h2{font-size:clamp(30px,9vw,40px)}
+  main .lead{font-size:17px;margin-bottom:0}
+  main .body figure{margin-bottom:20px;border-width:4px}
+  main .body dl{font-size:14px;gap:6px 12px;grid-template-columns:92px 1fr}
+  main .body dt{font-size:11px}
+  main .body .tags{margin-top:12px}
+  .index{margin-bottom:40px}
+  .index a{gap:12px;padding:9px 0}
+  .index .n{width:22px}
+}

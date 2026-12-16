@@ -1,0 +1,17 @@
+.card:hover{transform:translate(-3px,-3px) rotate(0)!important;box-shadow:8px 8px 0 #000a;transition:transform .15s,box-shadow .15s}
+.asc-toggle{font:11px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--paper);border:0;padding:2px 8px;cursor:pointer}
+.asc-toggle[hidden]{display:none}
+/* rich folder-tab cards: solid colour, 1.5px ink border, same-hue offset shadow box */
+.card{--bgc:#d9528f;--sh:#6b2748;--fg:#101010;width:230px;height:150px;padding:18px 20px 14px;display:flex;flex-direction:column;justify-content:space-between;
+background:var(--bgc);color:var(--fg);border:1.5px solid #101010;box-shadow:10px 10px 0 var(--sh);transition:transform .15s,box-shadow .15s}
+.card::before{content:"";position:absolute;left:-1.5px;top:-15px;width:58px;height:15px;background:var(--bgc);border:1.5px solid #101010;border-bottom:0}
+.card b{font:700 26px/1 var(--display);letter-spacing:-.03em;border:0;padding:0;margin:0}
+.card span{display:flex;justify-content:space-between;align-items:center;font:700 12px var(--body);text-transform:none;letter-spacing:.04em}
+.card span i{font-style:normal;font-size:15px}
+.card:hover{box-shadow:14px 14px 0 var(--sh)}
+.c1{--bgc:#d9528f;--sh:#6b2748}
+.c2{--bgc:#bdf56a;--sh:#55742a}
+.c3{--bgc:#7857ee;--sh:#3b2c8a;--fg:#fcfcfc}
+.card.c3::before{border-color:#101010}
+@media(max-width:720px){.card{width:100%!important;height:120px}}
+.card em{font-style:normal}

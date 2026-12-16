@@ -29,3 +29,14 @@ main{max-width:none;padding:0 0 100px}
 .chap{grid-template-columns:minmax(0,1fr);gap:24px}
 .diag{justify-self:start}
 }
+/* v2: front-facing cutout anchored right, copy kept left so it never covers the face */
+.about-hero img{inset:auto;right:clamp(0px,4vw,64px);bottom:0;left:auto;top:auto;width:auto;height:100%;max-width:60%;object-fit:contain;object-position:right bottom;
+-webkit-mask-image:none;mask-image:none;filter:grayscale(1) contrast(1.08) brightness(.95)}
+.about-hero::after{background:linear-gradient(0deg,var(--bg) 0%,#0b0c0e00 38%)}
+.about-hero .copy{max-width:min(620px,56%)}
+.about-hero h1{font-size:clamp(36px,5.2vw,76px)}
+@media(max-width:720px){
+.about-hero{height:auto;min-height:560px}
+.about-hero img{max-width:100%;right:-10%;height:70%;opacity:.5;-webkit-mask-image:none;mask-image:none}
+.about-hero .copy{max-width:100%;position:absolute}
+}

@@ -20,3 +20,4 @@ html{scroll-padding-top:60px}
 .menu .soc-list a{font:700 12px var(--mono);text-transform:uppercase;letter-spacing:.04em;border:0;padding:4px 0;display:inline;min-height:0}
 .menu .soc-list a:hover{background:var(--lime)}
 @media(max-width:720px){.soc{display:none}}
+.ic{width:1.1em;height:1.1em;display:block}.soc a{display:flex;align-items:center}.soc .ic{width:16px;height:16px}.menu .soc-list a{display:inline-flex;align-items:center;gap:6px}

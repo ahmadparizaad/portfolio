@@ -40,3 +40,4 @@ main{max-width:none;padding:0 0 100px}
 .about-hero img{max-width:100%;right:-10%;height:70%;opacity:.5;-webkit-mask-image:none;mask-image:none}
 .about-hero .copy{max-width:100%;position:absolute}
 }
+.chap .btn:not(.l){border:1px solid var(--paper);margin-left:8px}

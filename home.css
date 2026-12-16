@@ -24,3 +24,9 @@ background:var(--bgc);color:var(--fg);border:1.5px solid #101010;box-shadow:10px
 .c3{left:64%;right:auto;top:auto;bottom:11%;z-index:2}
 .hero{left:13%;bottom:5%;z-index:3}
 }
+/* v4: black-and-white photo tile with the live log laid over it */
+.shot{position:relative;aspect-ratio:1;background:radial-gradient(circle at 50% 35%,#34353a,#000 78%);overflow:hidden}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 100%;filter:grayscale(1) contrast(1.1)}
+.tile pre#log{position:absolute;left:14px;right:14px;bottom:12px;height:auto;padding:0;overflow:hidden;white-space:pre-wrap;font:13px/1.6 var(--mono);color:var(--lime);text-shadow:0 0 6px #000,0 1px 0 #000}
+@media(min-width:721px){.tile{width:min(640px,calc(100vh - 190px))}}
+.tile pre#log{top:12px;bottom:auto;max-width:62%}
